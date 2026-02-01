@@ -1,0 +1,70 @@
+'''
+Average embedding extraction time: 56.57 ms
+Average FAISS search time: 0.06 ms
+Total average inference (embedding + FAISS): 56.63 ms
+Top-5 nearest neighbors indices: [7 8 0 2 6]
+Distances: [458.89752 464.50293 465.27136 482.47812 489.96268]
+'''
+'''
+Average embedding extraction time: 46.72 ms
+Average FAISS search time: 0.06 ms
+Total average inference (embedding + FAISS): 46.78 ms
+Top-5 nearest neighbors indices: [6 1 4 3 9]
+Distances: [452.83252 467.61328 475.3373  487.17267 488.46652]
+'''
+'''
+Average embedding extraction time: 39.61 ms
+Average FAISS search time: 0.06 ms
+Total average inference (embedding + FAISS): 39.67 ms
+Top-5 nearest neighbors indices: [8 6 0 7 2]
+Distances: [488.3813  508.50726 517.4967  518.72217 521.6832 ]
+'''
+'''
+Average embedding extraction time: 71.38 ms
+Average FAISS search time: 0.06 ms
+Total average inference (embedding + FAISS): 71.44 ms
+Top-5 nearest neighbors indices: [8 5 1 0 4]
+Distances: [510.86884 514.0901  521.14966 521.4542  535.16833]
+'''
+'''
+Average embedding extraction time: 63.11 ms
+Average FAISS search time: 0.07 ms
+Total average inference (embedding + FAISS): 63.18 ms
+Top-5 nearest neighbors indices: [2 8 9 4 7]
+Distances: [472.43073 480.3887  485.63898 493.63263 498.6315 ]
+'''
+'''
+Average embedding extraction time: 40.14 ms
+Average FAISS search time: 0.06 ms
+Total average inference (embedding + FAISS): 40.21 ms
+Top-5 nearest neighbors indices: [3 9 7 4 1]
+Distances: [434.57822 471.1192  489.62012 493.3199  509.5108 ]
+'''
+'''
+Average embedding extraction time: 58.47 ms
+Average FAISS search time: 0.06 ms
+Total average inference (embedding + FAISS): 58.53 ms
+Top-5 nearest neighbors indices: [9 8 2 6 4]
+Distances: [477.1498  489.8133  491.1673  497.42474 501.7336 ]
+'''
+'''
+Average embedding extraction time: 71.70 ms
+Average FAISS search time: 0.06 ms
+Total average inference (embedding + FAISS): 71.76 ms
+Top-5 nearest neighbors indices: [0 4 1 5 9]
+Distances: [497.86438 503.38434 506.3522  508.05048 508.8994 ]
+'''
+'''
+Average embedding extraction time: 65.29 ms
+Average FAISS search time: 0.09 ms
+Total average inference (embedding + FAISS): 65.38 ms
+Top-5 nearest neighbors indices: [7 2 9 1 6]
+Distances: [474.326   488.19495 490.8999  493.41006 502.38138]
+'''
+'''
+Average embedding extraction time: 50.83 ms
+Average FAISS search time: 0.06 ms
+Total average inference (embedding + FAISS): 50.89 ms
+Top-5 nearest neighbors indices: [2 4 7 9 0]
+Distances: [451.73425 459.58774 481.84155 498.88556 512.90295]
+'''
